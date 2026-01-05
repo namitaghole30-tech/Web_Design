@@ -1,0 +1,136 @@
+========================================================
+ SESSION 5 : IMAGE MAPPING
+ (Client Side & Server Side)
+ 
+========================================================
+
+--------------------------------------------------------
+1) INTRODUCTION
+--------------------------------------------------------
+Image Mapping allows different areas
+of a single image to act as different links.
+
+Used when:
+- One image has multiple clickable parts
+- Map, chart, floor plan, product layout
+
+========================================================
+2) TYPES OF IMAGE MAPPING
+========================================================
+1) Client Side Image Mapping
+2) Server Side Image Mapping
+
+========================================================
+3) CLIENT SIDE IMAGE MAPPING
+========================================================
+
+--------------------------------------------------------
+WHAT IS CLIENT SIDE IMAGE MAPPING?
+--------------------------------------------------------
+Clickable areas are handled by the browser.
+No server processing needed.
+
+Tags used:
+<img>, <map>, <area>
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Example:
+- College campus map
+- Website navigation banner
+- India map with state links
+
+--------------------------------------------------------
+CLIENT SIDE – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<img src="campus.png" usemap="#campusmap">
+
+<map name="campusmap">
+  <area shape="rect" coords="10,10,150,80"
+        href="library.html"
+        alt="Library">
+
+  <area shape="circle" coords="300,150,40"
+        href="canteen.html"
+        alt="Canteen">
+</map>
+
+--------------------------------------------------------
+SHAPE TYPES
+--------------------------------------------------------
+rect   → Rectangle
+circle → Circle
+poly   → Polygon
+
+========================================================
+4) SERVER SIDE IMAGE MAPPING
+========================================================
+
+--------------------------------------------------------
+WHAT IS SERVER SIDE IMAGE MAPPING?
+--------------------------------------------------------
+Click coordinates are sent to the server
+for processing.
+
+Uses ismap attribute.
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Example:
+- Old websites
+- Server-based applications
+
+--------------------------------------------------------
+SERVER SIDE – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<a href="process.jsp">
+  <img src="options.png" ismap>
+</a>
+
+--------------------------------------------------------
+HOW IT WORKS
+--------------------------------------------------------
+User clicks image →
+Coordinates sent to server →
+Server decides action
+
+========================================================
+5) CLIENT vs SERVER SIDE MAPPING
+========================================================
+
+Client Side:
+- Faster
+- Browser handled
+- Uses <map> & <area>
+
+Server Side:
+- Server handled
+- Uses ismap
+- Slower
+
+========================================================
+6) REAL WORLD COMBINED EXAMPLE
+========================================================
+
+--------------------------------------------------------
+Example: ONLINE SHOP FLOOR MAP
+--------------------------------------------------------
+• Click Electronics → electronics.html
+• Click Clothing    → clothing.html
+
+--------------------------------------------------------
+7) INTERVIEW POINTS
+--------------------------------------------------------
+- Client side is preferred
+- Server side is outdated
+- <area> defines clickable area
+- usemap connects image & map
+
+========================================================
+8) SESSION SUMMARY
+========================================================
+Image Mapping allows multiple links
+inside one image.
+

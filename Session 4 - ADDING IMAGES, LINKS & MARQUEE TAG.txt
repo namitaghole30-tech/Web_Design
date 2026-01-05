@@ -1,0 +1,198 @@
+========================================================
+ SESSION 4 : ADDING IMAGES, LINKS & MARQUEE TAG
+ =======================================================
+
+--------------------------------------------------------
+1) INTRODUCTION
+--------------------------------------------------------
+Images, links and moving text are used to
+make websites attractive and interactive.
+
+Used in:
+- Company websites
+- E-commerce sites
+- College portals
+- Advertisement banners
+
+========================================================
+2) IMAGE TAG <img>
+========================================================
+
+--------------------------------------------------------
+WHAT IS <img> TAG?
+--------------------------------------------------------
+<img> tag is used to display images
+on a web page.
+
+It is an empty tag.
+
+--------------------------------------------------------
+COMMON ATTRIBUTES
+--------------------------------------------------------
+src     → Image path
+alt     → Alternate text
+width   → Image width
+height  → Image height
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Example:
+- Company logo
+- Product images
+- Profile photo
+
+--------------------------------------------------------
+IMAGE TAG – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<img src="logo.png" alt="Company Logo"
+     width="150" height="80">
+
+--------------------------------------------------------
+REAL LIFE SCENARIO
+--------------------------------------------------------
+On a shopping website,
+each product shows image + name.
+
+========================================================
+3) ANCHOR TAG <a> (LINK)
+========================================================
+
+--------------------------------------------------------
+WHAT IS <a> TAG?
+--------------------------------------------------------
+<a> tag is used to create hyperlinks.
+
+--------------------------------------------------------
+IMPORTANT ATTRIBUTES
+--------------------------------------------------------
+href   → Destination URL
+target → Where to open link
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Example:
+- Login link
+- Register link
+- Contact Us page
+
+--------------------------------------------------------
+ANCHOR TAG – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<a href="https://www.google.com"
+   target="_blank">
+   Visit Google
+</a>
+
+--------------------------------------------------------
+EMAIL & PHONE LINKS (REAL USE)
+--------------------------------------------------------
+<a href="mailto:info@company.com">
+   Email Us
+</a>
+
+<a href="tel:9876543210">
+   Call Now
+</a>
+
+========================================================
+4) IMAGE AS A LINK
+========================================================
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Example:
+Clicking company logo redirects
+to home page.
+
+--------------------------------------------------------
+PRACTICAL EXAMPLE
+--------------------------------------------------------
+<a href="home.html">
+   <img src="logo.png" alt="Home">
+</a>
+
+========================================================
+5) MARQUEE TAG <marquee>
+========================================================
+
+--------------------------------------------------------
+WHAT IS MARQUEE TAG?
+--------------------------------------------------------
+<marquee> tag is used to display
+scrolling text or images.
+
+- Note:
+Marquee is deprecated but
+still asked in interviews.
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Example:
+- Exam notifications
+- Job alerts
+- Offers & announcements
+
+--------------------------------------------------------
+MARQUEE – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<marquee>
+Admissions Open for 2026 Batch!
+</marquee>
+
+--------------------------------------------------------
+MARQUEE ATTRIBUTES
+--------------------------------------------------------
+direction → left, right, up, down
+behavior  → scroll, slide, alternate
+speed     → scrollamount
+
+--------------------------------------------------------
+MARQUEE WITH ATTRIBUTES
+--------------------------------------------------------
+<marquee direction="right"
+         scrollamount="6">
+  50% Discount on Courses!
+</marquee>
+
+========================================================
+6) COMBINED REAL WORLD EXAMPLE
+========================================================
+
+--------------------------------------------------------
+Example: COLLEGE WEBSITE HOME PAGE
+--------------------------------------------------------
+
+<img src="college_logo.png"
+     alt="College Logo"
+     width="120">
+
+<marquee>
+  Welcome to ABC College – Admissions Open
+</marquee>
+
+<a href="admission.html">
+  Apply Online
+</a> |
+<a href="contact.html">
+  Contact Us
+</a>
+
+--------------------------------------------------------
+7) INTERVIEW POINTS
+--------------------------------------------------------
+- <img> is an empty tag
+- alt improves accessibility
+- <a> is used for navigation
+- Marquee is deprecated
+
+========================================================
+8) SESSION SUMMARY
+--------------------------------------------------------
+Image   → Visual content
+Link    → Navigation
+Marquee → Moving information
+

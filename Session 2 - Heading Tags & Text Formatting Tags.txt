@@ -1,0 +1,293 @@
+========================================================
+   SESSION 2 : HEADING TAGS & TEXT FORMATTING TAGS
+========================================================
+
+--------------------------------------------------------
+1) INTRODUCTION
+--------------------------------------------------------
+HTML provides tags to display headings and
+format text on a web page.
+
+These tags help in:
+- Proper content structure
+- Readability
+- Professional look
+
+--------------------------------------------------------
+2) HEADING TAGS (h1 to h6)
+--------------------------------------------------------
+HTML provides 6 heading tags:
+
+<h1>  Biggest heading
+<h2>
+<h3>
+<h4>
+<h5>
+<h6>  Smallest heading
+
+--------------------------------------------------------
+3) REAL WORLD USE OF HEADING TAGS
+--------------------------------------------------------
+Example: COLLEGE WEBSITE
+
+<h1> College Name </h1>
+<h2> Department Name </h2>
+<h3> Course Details </h3>
+<h4> Subjects </h4>
+<h5> Notes </h5>
+<h6> Footer Information </h6>
+
+--------------------------------------------------------
+4) HEADING TAGS – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<h1>ABC Engineering College</h1>
+<h2>Computer Science Department</h2>
+<h3>Full Stack Development Course</h3>
+<h4>Semester 1 Subjects</h4>
+<h5>HTML, CSS, JavaScript</h5>
+<h6>Academic Year 2026</h6>
+
+--------------------------------------------------------
+5) TEXT FORMATTING TAGS
+--------------------------------------------------------
+Used to change appearance of text.
+
+Common Formatting Tags:
+<b>      Bold text
+<strong> Important text
+<i>      Italic text
+<em>     Emphasized text
+<u>      Underline
+<mark>   Highlight text
+<small>  Small text
+<del>    Deleted text
+<sub>    Subscript
+<sup>    Superscript
+--------------------------------------------------------
+6) REAL WORLD USE OF TEXT FORMATTING
+--------------------------------------------------------
+Example: ONLINE NOTICE BOARD
+
+- Important notices in bold
+- Dates in underline
+- New updates highlighted
+- Fees with deleted old amount
+
+--------------------------------------------------------
+7) TEXT FORMATTING – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<p>
+<b>Admission Open</b> for <strong>2026 Batch</strong><br>
+<u>Last Date:</u> 31st March 2026<br>
+<mark>Limited Seats Available</mark><br>
+Old Fees: <del>50000</del><br>
+New Fees: <b>45000</b><br>
+Water Formula: H<sub>2</sub>O<br>
+Math Formula: x<sup>2</sup>
+</p>
+
+--------------------------------------------------------
+8) DIFFERENCE: b vs strong
+--------------------------------------------------------
+<b>       Only visual bold
+<strong>  Bold + important meaning
+
+--------------------------------------------------------
+9) DIFFERENCE: i vs em
+--------------------------------------------------------
+<i>    Only italic style
+<em>   Italic + emphasis meaning
+
+--------------------------------------------------------
+10) COMBINED REAL WORLD EXAMPLE
+--------------------------------------------------------
+Example: COMPANY WEBSITE HOME PAGE
+
+<h1>Tech Solutions Pvt Ltd</h1>
+<h2>We Build Smart Applications</h2>
+
+<p>
+<strong>Trusted IT Company</strong> since <b>2010</b><br>
+<mark>Special Offer</mark> for New Clients<br>
+Contact us for <em>Web Development</em> services
+</p>
+
+--------------------------------------------------------
+11) ADVANTAGES
+--------------------------------------------------------
+- Improves page structure
+- Easy reading
+- SEO friendly
+- Professional UI
+
+--------------------------------------------------------
+12) SESSION SUMMARY
+--------------------------------------------------------
+- Heading tags define content hierarchy
+- Text formatting tags improve readability
+- Used in real websites like colleges,
+  companies, notices and blogs
+============================
+
+     PARAGRAPH, BREAK & COMMENT TAGS
+  
+--------------------------------------------------------
+1) INTRODUCTION
+--------------------------------------------------------
+HTML provides basic text-structure tags to
+organize content neatly on a web page.
+
+These tags are used in:
+- Blogs
+- Company websites
+- Portfolios
+- Online notices
+
+--------------------------------------------------------
+2) PARAGRAPH TAG <p>
+--------------------------------------------------------
+<p> tag is used to display a block of text
+as a paragraph.
+
+Each paragraph starts on a new line
+with some space before and after.
+
+--------------------------------------------------------
+3) REAL WORLD USE OF <p> TAG
+--------------------------------------------------------
+Example: COMPANY ABOUT US PAGE
+
+- Company description
+- Vision and mission
+- Service details
+
+--------------------------------------------------------
+4) PARAGRAPH TAG – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<p>
+Tech Solutions Pvt Ltd is a leading IT company
+providing web and software solutions to clients
+across the globe.
+</p>
+
+<p>
+We specialize in Full Stack Development,
+Mobile Applications and Cloud Services.
+</p>
+
+--------------------------------------------------------
+5) LINE BREAK TAG <br>
+--------------------------------------------------------
+<br> tag is used to break a line
+without starting a new paragraph.
+
+It is an empty tag (no closing tag).
+
+--------------------------------------------------------
+6) REAL WORLD USE OF <br> TAG
+--------------------------------------------------------
+Example: ADDRESS, CONTACT DETAILS
+
+Used when content must appear in
+multiple lines but remain related.
+
+--------------------------------------------------------
+7) LINE BREAK – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<p>
+Tech Solutions Pvt Ltd<br>
+2nd Floor, ABC Complex<br>
+Pune, Maharashtra<br>
+Contact: 9876543210
+</p>
+
+--------------------------------------------------------
+8) HORIZONTAL RULE TAG <hr>
+--------------------------------------------------------
+<hr> tag is used to draw a horizontal line.
+
+Used to separate content sections.
+
+--------------------------------------------------------
+9) REAL WORLD USE OF <hr>
+--------------------------------------------------------
+Example:
+- Separating header and content
+- Dividing sections in resume
+- Blog content separation
+
+--------------------------------------------------------
+10) HORIZONTAL RULE – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<h2>Company Profile</h2>
+<hr>
+<p>
+We deliver innovative IT solutions.
+</p>
+<hr>
+<p>
+Customer satisfaction is our priority.
+</p>
+
+--------------------------------------------------------
+11) COMMENT TAG <!-- -->
+--------------------------------------------------------
+HTML comments are not displayed
+in the browser.
+
+Used for:
+- Notes for developers
+- Code explanation
+- Temporarily disabling code
+
+--------------------------------------------------------
+12) REAL WORLD USE OF COMMENTS
+--------------------------------------------------------
+Example:
+Developer adds instructions or reminders
+inside code without showing to users.
+
+--------------------------------------------------------
+13) COMMENT TAG – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<!-- Header Section Start -->
+<h1>Welcome to Our Website</h1>
+<!-- Header Section End -->
+
+<!-- This paragraph is for company intro -->
+<p>We provide professional services.</p>
+
+--------------------------------------------------------
+14) COMBINED REAL WORLD EXAMPLE
+--------------------------------------------------------
+Example: SIMPLE WEB PAGE
+
+<h1>Online Training Institute</h1>
+<hr>
+
+<p>
+We provide training in HTML, CSS,
+JavaScript and Full Stack Development.
+</p>
+
+<p>
+Course Duration: 6 Months<br>
+Mode: Online + Offline<br>
+Contact: 9000000000
+</p>
+
+<!-- Footer Section -->
+<hr>
+<p>© 2026 Training Institute</p>
+
+--------------------------------------------------------
+15) SESSION SUMMARY
+--------------------------------------------------------
+<p>   -> Used for paragraphs
+<br>  -> Used for line break
+<hr>  -> Used to separate sections
+<!-- --> -> Used for comments
+
+These tags are used in almost every
+real-world website.
+

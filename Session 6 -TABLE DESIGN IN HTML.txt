@@ -1,0 +1,169 @@
+========================================================
+ SESSION 6 : TABLE DESIGN IN HTML
+========================================================
+
+--------------------------------------------------------
+1) INTRODUCTION
+--------------------------------------------------------
+HTML tables are used to display data
+in rows and columns format.
+
+Used in:
+- Student reports
+- Employee details
+- Product price lists
+- Timetables
+
+========================================================
+2) BASIC TABLE TAGS
+========================================================
+<table>  → Creates table
+<tr>     → Table row
+<th>     → Table heading
+<td>     → Table data
+
+========================================================
+3) REAL WORLD USE
+========================================================
+Example:
+STUDENT MARKSHEET
+
+========================================================
+4) BASIC TABLE – PRACTICAL EXAMPLE
+========================================================
+<table border="1">
+  <tr>
+    <th>Roll No</th>
+    <th>Name</th>
+    <th>Marks</th>
+  </tr>
+  <tr>
+    <td>101</td>
+    <td>Amit</td>
+    <td>85</td>
+  </tr>
+  <tr>
+    <td>102</td>
+    <td>Riya</td>
+    <td>90</td>
+  </tr>
+</table>
+
+========================================================
+5) TABLE ATTRIBUTES
+========================================================
+border      → Table border
+cellpadding → Space inside cell
+cellspacing → Space between cells
+width       → Table width
+align       → Table alignment
+
+========================================================
+6) TABLE WITH ATTRIBUTES
+========================================================
+<table border="1" cellpadding="5"
+       cellspacing="0" width="60%">
+  <tr>
+    <th>Emp ID</th>
+    <th>Name</th>
+    <th>Salary</th>
+  </tr>
+  <tr>
+    <td>201</td>
+    <td>Ravi</td>
+    <td>35000</td>
+  </tr>
+</table>
+
+========================================================
+7) ROWSPAN & COLSPAN
+========================================================
+rowspan → Merge rows
+colspan → Merge columns
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Example:
+TIMETABLE / BILL FORMAT
+
+========================================================
+8) ROWSPAN & COLSPAN EXAMPLE
+========================================================
+<table border="1">
+  <tr>
+    <th>Day</th>
+    <th>Subject</th>
+    <th>Time</th>
+  </tr>
+  <tr>
+    <td rowspan="2">Monday</td>
+    <td>Math</td>
+    <td>10–11</td>
+  </tr>
+  <tr>
+    <td>Science</td>
+    <td>11–12</td>
+  </tr>
+</table>
+
+========================================================
+9) TABLE CAPTION
+========================================================
+<caption> tag adds table title.
+
+--------------------------------------------------------
+EXAMPLE
+--------------------------------------------------------
+<table border="1">
+  <caption>Student Attendance</caption>
+  <tr>
+    <th>Name</th>
+    <th>Status</th>
+  </tr>
+  <tr>
+    <td>Amit</td>
+    <td>Present</td>
+  </tr>
+</table>
+
+========================================================
+10) REAL WORLD COMBINED EXAMPLE
+========================================================
+
+--------------------------------------------------------
+Example: ONLINE SHOP PRICE LIST
+--------------------------------------------------------
+<table border="1" width="70%">
+  <caption>Product Price List</caption>
+  <tr>
+    <th>Product</th>
+    <th>Price</th>
+    <th>Availability</th>
+  </tr>
+  <tr>
+    <td>Laptop</td>
+    <td>50000</td>
+    <td>In Stock</td>
+  </tr>
+  <tr>
+    <td>Mobile</td>
+    <td>20000</td>
+    <td>Out of Stock</td>
+  </tr>
+</table>
+
+========================================================
+11) INTERVIEW POINTS
+========================================================
+- <th> text is bold & centered
+- rowspan merges rows
+- colspan merges columns
+- Tables are for data display
+
+========================================================
+12) SESSION SUMMARY
+========================================================
+Tables organize data clearly using
+rows and columns in real-world apps.
+

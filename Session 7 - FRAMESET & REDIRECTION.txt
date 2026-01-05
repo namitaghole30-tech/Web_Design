@@ -1,0 +1,309 @@
+========================================================
+ SESSION 7 : FRAMESET & REDIRECTION
+========================================================
+
+--------------------------------------------------------
+1) INTRODUCTION
+--------------------------------------------------------
+Frames allow multiple HTML pages to be
+displayed within a single browser window.
+
+Redirection automatically moves the user
+from one page to another.
+
+========================================================
+2) FRAMESET
+========================================================
+
+--------------------------------------------------------
+WHAT IS FRAMESET?
+--------------------------------------------------------
+<frameset> divides browser window
+into multiple frames.
+
+- Note:
+Frameset is deprecated but still
+asked in interviews.
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Example:
+Old admin panels
+Left menu + right content
+
+--------------------------------------------------------
+BASIC FRAMESET STRUCTURE
+--------------------------------------------------------
+<html>
+<frameset cols="25%,75%">
+  <frame src="menu.html">
+  <frame src="content.html">
+</frameset>
+</html>
+
+--------------------------------------------------------
+FRAMESET TYPES
+--------------------------------------------------------
+cols → Vertical split
+rows → Horizontal split
+
+--------------------------------------------------------
+FRAMESET WITH ROWS
+--------------------------------------------------------
+<frameset rows="20%,80%">
+  <frame src="header.html">
+  <frame src="main.html">
+</frameset>
+
+========================================================
+3) NESTED FRAMESET
+========================================================
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Header + Sidebar + Content
+
+--------------------------------------------------------
+NESTED FRAMESET EXAMPLE
+--------------------------------------------------------
+<frameset rows="20%,80%">
+  <frame src="header.html">
+  <frameset cols="30%,70%">
+    <frame src="menu.html">
+    <frame src="page.html">
+  </frameset>
+</frameset>
+
+========================================================
+4) REDIRECTION
+========================================================
+
+--------------------------------------------------------
+WHAT IS REDIRECTION?
+--------------------------------------------------------
+Automatically sending the user
+from one page to another.
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+- Login success page
+- Payment completion
+- Website maintenance
+
+========================================================
+5) HTML REDIRECTION
+========================================================
+
+--------------------------------------------------------
+META TAG REDIRECTION
+--------------------------------------------------------
+<meta http-equiv="refresh"
+      content="5;url=login.html">
+
+--------------------------------------------------------
+MEANING
+--------------------------------------------------------
+Redirects to login.html
+after 5 seconds.
+
+========================================================
+6) JAVASCRIPT REDIRECTION
+========================================================
+
+--------------------------------------------------------
+PRACTICAL EXAMPLE
+--------------------------------------------------------
+<script>
+  window.location.href = "home.html";
+</script>
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Login success → Dashboard page
+
+========================================================
+7) REAL WORLD COMBINED EXAMPLE
+========================================================
+
+--------------------------------------------------------
+Example: ADMIN DASHBOARD
+--------------------------------------------------------
+Left → Menu frame
+Right → Content frame
+After logout → Redirect to login page
+
+========================================================
+8) INTERVIEW POINTS
+========================================================
+- Frameset is deprecated
+- iframe is used in modern HTML
+- Meta refresh used for redirection
+- JS redirection is dynamic
+
+========================================================
+9) SESSION SUMMARY
+========================================================
+Frames divide page
+Redirection moves user automatically
+
+=====================
+--------------------------------------------------------
+1) INTRODUCTION
+--------------------------------------------------------
+Frames are used to load one HTML page
+inside another HTML page.
+
+Modern HTML uses <iframe> instead of
+<frameset>.
+
+========================================================
+2) FRAMESET (OLD – INTERVIEW PURPOSE)
+========================================================
+
+--------------------------------------------------------
+WHAT IS FRAMESET?
+--------------------------------------------------------
+Splits browser window into multiple frames.
+
+- Deprecated (not used now)
+
+--------------------------------------------------------
+EXAMPLE
+--------------------------------------------------------
+<frameset cols="30%,70%">
+  <frame src="menu.html">
+  <frame src="content.html">
+</frameset>
+
+========================================================
+3) IFRAME (IMPORTANT )
+========================================================
+
+--------------------------------------------------------
+WHAT IS IFRAME?
+--------------------------------------------------------
+<iframe> is used to embed another
+HTML page, website, video or map
+inside a web page.
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+- Google Maps
+- YouTube videos
+- Payment gateways
+- Admin dashboards
+
+========================================================
+4) BASIC IFRAME EXAMPLE
+========================================================
+
+--------------------------------------------------------
+EXAMPLE: LOAD ANOTHER PAGE
+--------------------------------------------------------
+<iframe src="about.html"
+        width="600"
+        height="300">
+</iframe>
+
+--------------------------------------------------------
+REAL LIFE SCENARIO
+--------------------------------------------------------
+Main page stays same
+Only content inside iframe changes
+
+========================================================
+5) IFRAME WITH MENU (REAL WORLD)
+========================================================
+
+--------------------------------------------------------
+Example: ADMIN DASHBOARD
+--------------------------------------------------------
+
+--- index.html ---
+<a href="home.html" target="myframe">Home</a>
+<a href="profile.html" target="myframe">Profile</a>
+<a href="settings.html" target="myframe">Settings</a>
+
+<br><br>
+
+<iframe name="myframe"
+        width="800"
+        height="400">
+</iframe>
+
+--------------------------------------------------------
+HOW IT WORKS
+--------------------------------------------------------
+Click menu →
+Page loads inside iframe →
+No full page reload
+
+========================================================
+6) IFRAME FOR YOUTUBE VIDEO
+========================================================
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Online training websites
+
+--------------------------------------------------------
+EXAMPLE
+--------------------------------------------------------
+<iframe width="560"
+        height="315"
+        src="https://www.youtube.com/embed/VIDEO_ID">
+</iframe>
+
+========================================================
+7) IFRAME FOR GOOGLE MAP
+========================================================
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Company location on Contact page
+
+--------------------------------------------------------
+EXAMPLE
+--------------------------------------------------------
+<iframe
+ src="https://www.google.com/maps/embed">
+</iframe>
+
+========================================================
+8) REDIRECTION (WITH IFRAME CONTEXT)
+========================================================
+
+--------------------------------------------------------
+JAVASCRIPT REDIRECTION
+--------------------------------------------------------
+<script>
+  window.location.href = "login.html";
+</script>
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Logout → Redirect to login page
+
+========================================================
+9) INTERVIEW POINTS
+========================================================
+- <iframe> is replacement for frameset
+- iframe embeds external content
+- target attribute loads page in iframe
+- frameset is deprecated
+
+========================================================
+10) SESSION SUMMARY
+========================================================
+Frameset → Old method
+Iframe   → Modern & widely used
+Redirect → Automatic navigation
+

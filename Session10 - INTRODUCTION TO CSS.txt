@@ -1,0 +1,128 @@
+========================================================
+ SESSION 10 : INTRODUCTION TO CSS (INLINE CSS)
+ 
+========================================================
+
+--------------------------------------------------------
+1) INTRODUCTION TO CSS
+--------------------------------------------------------
+CSS stands for Cascading Style Sheets.
+
+CSS is used to:
+- Add colors
+- Change fonts
+- Control layout
+- Improve UI design
+
+========================================================
+2) WHY CSS IS NEEDED?
+--------------------------------------------------------
+HTML creates structure.
+CSS makes website attractive.
+
+--------------------------------------------------------
+3) TYPES OF CSS
+--------------------------------------------------------
+1) Inline CSS
+2) Internal CSS
+3) External CSS
+
+(Session 10 covers Inline CSS)
+
+========================================================
+4) INLINE CSS
+========================================================
+
+--------------------------------------------------------
+WHAT IS INLINE CSS?
+--------------------------------------------------------
+CSS written inside HTML tag
+using style attribute.
+
+--------------------------------------------------------
+SYNTAX
+--------------------------------------------------------
+<tag style="property:value;">
+
+========================================================
+5) REAL WORLD USE
+========================================================
+Used when:
+- Small changes needed
+- Testing styles
+- Quick UI fix
+
+========================================================
+6) INLINE CSS – PRACTICAL EXAMPLE
+========================================================
+
+--------------------------------------------------------
+Example: CHANGE TEXT COLOR
+--------------------------------------------------------
+<h1 style="color:blue;">
+  Welcome to Training Institute
+</h1>
+
+--------------------------------------------------------
+Example: BUTTON DESIGN
+--------------------------------------------------------
+<button style="background-color:green;
+               color:white;
+               padding:10px;">
+  Submit
+</button>
+
+========================================================
+7) INLINE CSS PROPERTIES
+========================================================
+color
+background-color
+font-size
+font-family
+text-align
+border
+padding
+margin
+
+========================================================
+8) REAL WORLD COMBINED EXAMPLE
+========================================================
+
+--------------------------------------------------------
+Example: LOGIN PAGE
+--------------------------------------------------------
+<form>
+  <h2 style="color:red; text-align:center;">
+    Login
+  </h2>
+
+  <input type="text"
+         style="border:2px solid black;"><br><br>
+
+  <input type="password"
+         style="border:2px solid black;"><br><br>
+
+  <input type="submit"
+         style="background-color:blue;
+                color:white;">
+</form>
+
+========================================================
+9) DISADVANTAGES OF INLINE CSS
+========================================================
+- Difficult to maintain
+- Repeated code
+- Not reusable
+
+========================================================
+10) INTERVIEW POINTS
+========================================================
+- Inline CSS has highest priority
+- Written using style attribute
+- Used for quick styling
+
+========================================================
+11) SESSION SUMMARY
+========================================================
+Inline CSS is quick but not
+recommended for large projects.

@@ -1,0 +1,199 @@
+========================================================
+ SESSION 9 : FORM DESIGNING IN HTML
+ 
+========================================================
+
+--------------------------------------------------------
+1) INTRODUCTION
+--------------------------------------------------------
+HTML Forms are used to collect user input
+and send data to server.
+
+Used in:
+- Login forms
+- Registration forms
+- Feedback forms
+- Online applications
+
+========================================================
+2) FORM TAG <form>
+========================================================
+
+--------------------------------------------------------
+WHAT IS FORM TAG?
+--------------------------------------------------------
+<form> tag is used to create a form.
+
+--------------------------------------------------------
+IMPORTANT ATTRIBUTES
+--------------------------------------------------------
+action → Server page
+method → GET / POST
+
+--------------------------------------------------------
+FORM BASIC STRUCTURE
+--------------------------------------------------------
+<form action="submit.php" method="post">
+  Form controls here
+</form>
+
+========================================================
+3) INPUT TAG <input>
+========================================================
+
+--------------------------------------------------------
+COMMON INPUT TYPES
+--------------------------------------------------------
+text
+password
+email
+number
+radio
+checkbox
+submit
+reset
+
+========================================================
+4) REAL WORLD USE
+========================================================
+
+--------------------------------------------------------
+Example: USER REGISTRATION FORM
+--------------------------------------------------------
+
+--------------------------------------------------------
+PRACTICAL EXAMPLE
+--------------------------------------------------------
+<form action="register.jsp" method="post">
+
+  Name:
+  <input type="text" name="name"><br><br>
+
+  Email:
+  <input type="email" name="email"><br><br>
+
+  Password:
+  <input type="password" name="pwd"><br><br>
+
+  Gender:
+  <input type="radio" name="gender">Male
+  <input type="radio" name="gender">Female
+  <br><br>
+
+  Skills:
+  <input type="checkbox">HTML
+  <input type="checkbox">CSS
+  <input type="checkbox">JS
+  <br><br>
+
+  <input type="submit" value="Register">
+  <input type="reset" value="Clear">
+
+</form>
+
+========================================================
+5) SELECT TAG <select>
+========================================================
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Dropdown for city / course selection
+
+--------------------------------------------------------
+EXAMPLE
+--------------------------------------------------------
+<select name="course">
+  <option>Python</option>
+  <option>Java</option>
+  <option>Full Stack</option>
+</select>
+
+========================================================
+6) TEXTAREA TAG <textarea>
+========================================================
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Feedback / Comments
+
+--------------------------------------------------------
+EXAMPLE
+--------------------------------------------------------
+<textarea rows="4" cols="30">
+</textarea>
+
+========================================================
+7) FIELDSET & LEGEND
+========================================================
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Grouping related form fields
+
+--------------------------------------------------------
+EXAMPLE
+--------------------------------------------------------
+<fieldset>
+  <legend>Login Details</legend>
+  Username: <input type="text"><br>
+  Password: <input type="password">
+</fieldset>
+
+========================================================
+8) FORM VALIDATION (BASIC)
+========================================================
+
+--------------------------------------------------------
+HTML VALIDATION ATTRIBUTES
+--------------------------------------------------------
+required
+maxlength
+minlength
+placeholder
+
+--------------------------------------------------------
+EXAMPLE
+--------------------------------------------------------
+<input type="email" required
+       placeholder="Enter email">
+
+========================================================
+9) INTERVIEW POINTS
+========================================================
+- GET shows data in URL
+- POST hides data
+- name attribute is important
+- required ensures validation
+
+========================================================
+10) REAL WORLD COMBINED EXAMPLE
+========================================================
+
+--------------------------------------------------------
+Example: ONLINE ADMISSION FORM
+--------------------------------------------------------
+<form>
+  Student Name:
+  <input type="text" required><br>
+
+  Course:
+  <select>
+    <option>BCA</option>
+    <option>MCA</option>
+  </select><br>
+
+  Address:
+  <textarea></textarea><br>
+
+  <input type="submit" value="Apply">
+</form>
+
+========================================================
+11) SESSION SUMMARY
+========================================================
+Forms collect user data and send
+it to server for processing.
+

@@ -1,0 +1,119 @@
+========================================================
+ SESSION 13 : WEB HOSTING INTRODUCTION
+ (How to Buy Server)
+========================================================
+--------------------------------------------------------
+1) INTRODUCTION TO WEB HOSTING
+--------------------------------------------------------
+Web Hosting means storing website files
+on a server so that users can access
+them via the internet.
+
+========================================================
+2) WHAT IS A SERVER?
+--------------------------------------------------------
+Server is a powerful computer
+that runs 24x7 and serves websites.
+
+========================================================
+3) TYPES OF HOSTING
+========================================================
+1) Shared Hosting
+2) VPS Hosting
+3) Dedicated Server
+4) Cloud Hosting
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Small website → Shared
+Business site → VPS / Cloud
+Large portal  → Dedicated
+
+========================================================
+4) DOMAIN NAME
+========================================================
+
+--------------------------------------------------------
+WHAT IS DOMAIN?
+--------------------------------------------------------
+Website address
+Example: www.mycompany.com
+
+--------------------------------------------------------
+POPULAR DOMAIN PROVIDERS
+--------------------------------------------------------
+GoDaddy
+Namecheap
+Google Domains
+
+========================================================
+5) STEPS TO BUY WEB HOSTING
+========================================================
+
+--------------------------------------------------------
+STEP 1: SELECT HOSTING PROVIDER
+--------------------------------------------------------
+Examples:
+- Bluehost
+- Hostinger
+- GoDaddy
+
+--------------------------------------------------------
+STEP 2: CHOOSE HOSTING PLAN
+--------------------------------------------------------
+- Disk space
+- Bandwidth
+- Email accounts
+
+--------------------------------------------------------
+STEP 3: BUY DOMAIN NAME
+--------------------------------------------------------
+Choose unique domain name
+(.com, .in, .org)
+
+--------------------------------------------------------
+STEP 4: PAYMENT & ACTIVATION
+--------------------------------------------------------
+Make payment →
+Server activated
+
+========================================================
+6) CONTROL PANEL (cPanel)
+========================================================
+
+--------------------------------------------------------
+WHAT IS cPanel?
+--------------------------------------------------------
+Web-based interface to manage:
+- Files
+- Databases
+- Emails
+- Domains
+
+========================================================
+7) REAL WORLD EXAMPLE
+========================================================
+
+--------------------------------------------------------
+Example: TRAINING INSTITUTE WEBSITE
+--------------------------------------------------------
+- Buy domain: trainingacademy.in
+- Buy shared hosting
+- Upload HTML pages
+- Website goes live
+
+========================================================
+8) INTERVIEW POINTS
+========================================================
+- Hosting stores website files
+- Domain is website address
+- Server runs 24x7
+- Shared hosting is cheapest
+
+========================================================
+9) SESSION SUMMARY
+========================================================
+Hosting → Space for website
+Domain  → Website name
+

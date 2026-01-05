@@ -1,0 +1,188 @@
+========================================================
+   SESSION 3 : HTML LIST TAGS
+   (Ordered, Unordered, Definition Lists)
+ 
+--------------------------------------------------------
+1) INTRODUCTION TO LISTS
+--------------------------------------------------------
+HTML lists are used to display related items
+in a proper and readable format.
+
+Lists are commonly used in:
+- Menus
+- Instructions	
+- Product details
+- Website navigation
+
+--------------------------------------------------------
+2) TYPES OF LISTS IN HTML
+--------------------------------------------------------
+1. Ordered List     (<ol>)
+2. Unordered List   (<ul>)
+3. Definition List  (<dl>)
+
+--------------------------------------------------------
+3) ORDERED LIST (<ol>)
+--------------------------------------------------------
+Ordered list displays items in a specific order
+(numbers, letters, roman numbers).
+
+--------------------------------------------------------
+4) REAL WORLD USE – ORDERED LIST
+--------------------------------------------------------
+Example:
+ONLINE EXAM STEPS / RECIPE STEPS
+
+--------------------------------------------------------
+5) ORDERED LIST – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<h3>Steps to Apply for Admission</h3>
+
+<ol>
+  <li>Fill Online Application Form</li>
+  <li>Upload Required Documents</li>
+  <li>Pay Application Fees</li>
+  <li>Submit Form</li>
+</ol>
+
+--------------------------------------------------------
+6) ORDERED LIST TYPES
+--------------------------------------------------------
+type="1"  -> Numbers (default)
+type="A"  -> Capital Letters
+type="a"  -> Small Letters
+type="I"  -> Roman Capital
+type="i"  -> Roman Small
+
+--------------------------------------------------------
+7) UNORDERED LIST (<ul>)
+--------------------------------------------------------
+Unordered list displays items without order
+(using bullets).
+
+--------------------------------------------------------
+8) REAL WORLD USE – UNORDERED LIST
+--------------------------------------------------------
+Example:
+WEBSITE FEATURES / SHOPPING APP FEATURES
+
+--------------------------------------------------------
+9) UNORDERED LIST – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<h3>Features of Online Shopping App</h3>
+
+<ul>
+  <li>Easy Registration</li>
+  <li>Secure Payment</li>
+  <li>Fast Delivery</li>
+  <li>24x7 Support</li>
+</ul>
+
+--------------------------------------------------------
+10) UNORDERED LIST TYPES
+--------------------------------------------------------
+type="disc"   -> Filled Circle (default)
+type="circle" -> Hollow Circle
+type="square" -> Square
+
+--------------------------------------------------------
+11) DEFINITION LIST (<dl>)
+--------------------------------------------------------
+Definition list is used to display terms
+and their descriptions.
+
+--------------------------------------------------------
+12) REAL WORLD USE – DEFINITION LIST
+--------------------------------------------------------
+Example:
+GLOSSARY / FAQ / TECHNICAL TERMS
+
+--------------------------------------------------------
+13) DEFINITION LIST – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<h3>Web Technology Terms</h3>
+
+<dl>
+  <dt>HTML</dt>
+  <dd>Used to create structure of web pages</dd>
+
+  <dt>CSS</dt>
+  <dd>Used to style web pages</dd>
+
+  <dt>JavaScript</dt>
+  <dd>Used to add interactivity</dd>
+</dl>
+
+--------------------------------------------------------
+14) NESTED LIST (REAL WORLD)
+--------------------------------------------------------
+Used for menus with sub-items.
+
+Example:
+College Course Structure
+
+--------------------------------------------------------
+15) NESTED LIST – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<ul>
+  <li>Computer Science
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+  </li>
+  <li>Mechanical</li>
+  <li>Civil</li>
+</ul>
+
+--------------------------------------------------------
+16) DIFFERENCE BETWEEN LIST TYPES
+--------------------------------------------------------
+Ordered List    -> Step-by-step information
+Unordered List  -> Features / options
+Definition List -> Term & meaning
+
+--------------------------------------------------------
+17) ADVANTAGES OF LISTS
+--------------------------------------------------------
+- Easy readability
+- Clean layout
+- Better user experience
+- Widely used in real websites
+
+--------------------------------------------------------
+18) REAL WORLD COMBINED EXAMPLE
+--------------------------------------------------------
+Example: RESTAURANT WEBSITE
+
+<h2>Menu</h2>
+
+<h3>Starters</h3>
+<ul>
+  <li>Soup</li>
+  <li>Paneer Tikka</li>
+</ul>
+
+<h3>Order Steps</h3>
+<ol>
+  <li>Select Item</li>
+  <li>Add to Cart</li>
+  <li>Make Payment</li>
+</ol>
+
+--------------------------------------------------------
+19) IMPORTANT INTERVIEW POINTS
+--------------------------------------------------------
+- <li> is used in <ol> and <ul>
+- <dt> and <dd> are used in <dl>
+- Lists can be nested
+- type attribute changes style
+
+--------------------------------------------------------
+20) SESSION SUMMARY
+--------------------------------------------------------
+HTML lists help to display information in
+organized form using ordered, unordered
+and definition lists in real-world websites.
+

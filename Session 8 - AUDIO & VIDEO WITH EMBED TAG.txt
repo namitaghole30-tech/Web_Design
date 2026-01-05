@@ -1,0 +1,156 @@
+========================================================
+ Session 8 - AUDIO & VIDEO WITH EMBED TAG
+ 
+========================================================
+
+--------------------------------------------------------
+1) INTRODUCTION
+--------------------------------------------------------
+Audio and Video tags are used to add
+multimedia content to web pages.
+
+Used in:
+- E-learning websites
+- Music apps
+- Company presentations
+- Online courses
+
+========================================================
+2) AUDIO TAG <audio>
+========================================================
+
+--------------------------------------------------------
+WHAT IS AUDIO TAG?
+--------------------------------------------------------
+<audio> tag is used to play sound files
+on a web page.
+
+--------------------------------------------------------
+COMMON ATTRIBUTES
+--------------------------------------------------------
+controls  → Play, pause buttons
+autoplay  → Play automatically
+loop      → Repeat audio
+muted     → Mute sound
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Example:
+Online training voice explanation
+
+--------------------------------------------------------
+AUDIO – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<audio controls>
+  <source src="intro.mp3" type="audio/mpeg">
+</audio>
+
+========================================================
+3) VIDEO TAG <video>
+========================================================
+
+--------------------------------------------------------
+WHAT IS VIDEO TAG?
+--------------------------------------------------------
+<video> tag is used to play video files
+inside a web page.
+
+--------------------------------------------------------
+COMMON ATTRIBUTES
+--------------------------------------------------------
+controls
+width, height
+autoplay
+loop
+poster → Thumbnail image
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Example:
+Product demo / recorded lecture
+
+--------------------------------------------------------
+VIDEO – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<video width="500" height="300" controls poster="thumb.jpg">
+  <source src="demo.mp4" type="video/mp4">
+</video>
+
+========================================================
+4) EMBED TAG <embed>
+========================================================
+
+--------------------------------------------------------
+WHAT IS EMBED TAG?
+--------------------------------------------------------
+<embed> tag is used to embed external
+media or plugins into a web page.
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Example:
+PDF viewer
+Old flash content
+External media
+
+--------------------------------------------------------
+EMBED – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<embed src="sample.pdf"
+       width="600"
+       height="400">
+
+========================================================
+5) VIDEO USING EMBED (REAL WORLD)
+========================================================
+
+--------------------------------------------------------
+Example: TRAINING WEBSITE
+--------------------------------------------------------
+<embed src="training.mp4"
+       width="500"
+       height="300">
+
+========================================================
+6) COMPARISON
+========================================================
+
+Audio Tag  → For sound files
+Video Tag  → For video files
+Embed Tag  → External media content
+
+========================================================
+7) INTERVIEW POINTS
+========================================================
+- <audio> and <video> are HTML5 tags
+- controls attribute is important
+- embed is less preferred now
+- video tag supports poster image
+
+========================================================
+8) REAL WORLD COMBINED EXAMPLE
+========================================================
+
+--------------------------------------------------------
+Example: ONLINE COURSE PAGE
+--------------------------------------------------------
+<h2>Python Course Introduction</h2>
+
+<audio controls>
+  <source src="welcome.mp3">
+</audio>
+
+<video width="600" controls>
+  <source src="lesson1.mp4">
+</video>
+
+========================================================
+9) SESSION SUMMARY
+========================================================
+Audio → Sound content
+Video → Visual content
+Embed → External media
+

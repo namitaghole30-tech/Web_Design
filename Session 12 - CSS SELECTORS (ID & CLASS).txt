@@ -1,0 +1,148 @@
+========================================================
+ SESSION 12 : CSS SELECTORS (ID & CLASS)
+ 
+========================================================
+
+--------------------------------------------------------
+1) INTRODUCTION TO CSS SELECTORS
+--------------------------------------------------------
+CSS selectors are used to select
+HTML elements and apply styles.
+
+========================================================
+2) ID SELECTOR (#id)
+========================================================
+
+--------------------------------------------------------
+WHAT IS ID SELECTOR?
+--------------------------------------------------------
+- Identifies ONE unique element
+- Uses # symbol
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Used for:
+- Header
+- Footer
+- Unique button
+
+--------------------------------------------------------
+ID SELECTOR – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<html>
+<head>
+<style>
+  #header {
+    background-color: lightblue;
+    text-align: center;
+    padding: 10px;
+  }
+</style>
+</head>
+<body>
+  <div id="header">My Website</div>
+</body>
+</html>
+
+========================================================
+3) CLASS SELECTOR (.class)
+========================================================
+
+--------------------------------------------------------
+WHAT IS CLASS SELECTOR?
+--------------------------------------------------------
+- Used for MULTIPLE elements
+- Uses . symbol
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Used for:
+- Buttons
+- Cards
+- Repeated design
+
+--------------------------------------------------------
+CLASS SELECTOR – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<html>
+<head>
+<style>
+  .btn {
+    background-color: green;
+    color: white;
+    padding: 10px;
+  }
+</style>
+</head>
+<body>
+  <button class="btn">Save</button>
+  <button class="btn">Update</button>
+</body>
+</html>
+
+========================================================
+4) DIFFERENCE BETWEEN ID & CLASS
+========================================================
+
+ID:
+- Unique
+- One element
+- Higher priority
+
+Class:
+- Multiple elements
+- Reusable
+- Lower priority than ID
+
+========================================================
+5) MULTIPLE CLASSES
+========================================================
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Combining styles
+
+--------------------------------------------------------
+EXAMPLE
+--------------------------------------------------------
+<style>
+  .box { padding: 10px; }
+  .red { background-color: red; }
+</style>
+
+<div class="box red">Alert</div>
+
+========================================================
+6) REAL WORLD COMBINED EXAMPLE
+========================================================
+
+--------------------------------------------------------
+Example: LOGIN PAGE
+--------------------------------------------------------
+<style>
+  #title { text-align: center; }
+  .input { width: 200px; margin: 5px; }
+  .btn { background: blue; color: white; }
+</style>
+
+<h2 id="title">Login</h2>
+<input class="input" type="text">
+<input class="input" type="password">
+<button class="btn">Login</button>
+
+========================================================
+7) INTERVIEW POINTS
+========================================================
+- ID used once per page
+- Class used multiple times
+- ID has higher specificity
+
+========================================================
+8) SESSION SUMMARY
+========================================================
+ID → Unique element
+Class → Reusable styling
+

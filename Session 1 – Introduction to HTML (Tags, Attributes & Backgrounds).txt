@@ -1,0 +1,232 @@
+Session 1 – Introduction to HTML (Tags, Attributes & Backgrounds)
+---
+
+HTML
+	HTML = Hyper Text Markup Language
+	Used to create web pages
+	Not a programming language
+	Non Case Sensitive Language
+
+---
+
+HTML TAG
+	Tag = Instruction to browser
+	Written inside < >
+	
+
+Example
+	`<p> Hello </p>`
+
+---
+
+TYPES OF TAGS
+
+1. Paired Tag
+   Opening + Closing tag
+
+Examples
+	`<html> </html>`
+	`<body> </body>`
+	`<p> </p>`
+
+2. Unpaired / Empty Tag
+   No closing tag
+
+Examples
+	`<br>`
+	`<hr>`
+	`<img>`
+
+---
+
+BASIC HTML STRUCTURE
+
+<html>
+<head>
+<title>My Page</title>
+</head>
+<body>
+HTML Page
+</body>
+</html>
+
+---
+
+HTML ATTRIBUTES
+	Attributes give extra information
+	Written in opening tag
+
+Syntax
+	`<tag attribute="value">`
+
+Examples
+	`<p align="center">Welcome</p>`
+	`<h1 style="color:red">HTML</h1>`
+
+Common Attributes
+	align
+	style
+	src
+	href
+	bgcolor
+
+---
+
+BACKGROUND IN HTML
+
+Background Color
+	<body bgcolor="lightblue">
+
+Background Image
+	<body background="bg.jpg">
+
+Using style attribute
+	<body style="background-color:yellow;">
+	<body style="background-image:url('bg.jpg');">
+
+---
+
+SIMPLE PROGRAM
+
+<html>
+<head>
+<title>HTML Session 1</title>
+</head>
+<body bgcolor="lightgreen">
+<h1>HTML</h1><br><br>
+<p>Welcome to Web Page</p>
+</body>
+</html>
+
+---
+
+IMPORTANT POINTS
+	HTML uses tags
+	Attributes add extra details
+	Background can be color or image
+	HTML is easy for beginners
+
+---
+===========================
+
+Session 1 – HTML (Tags, Attributes & Backgrounds)
+
+---
+1) HTML stands for
+	a) High Text Machine Language
+	b) Hyper Text Markup Language ✅
+	c) Hyper Tool Mark Language
+	d) Home Text Markup Language
+
+---
+
+2) HTML is used to
+	a) Design database
+	b) Create web pages ✅
+	c) Write programs
+	d) Create software
+
+---
+
+3) Which is a paired tag?
+	a) `<br>`
+	b) `<hr>`
+	c) `<p>` ✅
+	d) `<img>`
+
+---
+
+4) Which is an empty tag?
+	a) `<body>`
+	b) `<html>`
+	c) `<p>`
+	d) `<br>` ✅
+
+---
+
+5) Tags are written inside
+	a) ( )
+	b) { }
+	c) < > ✅
+	d) [ ]
+
+---
+
+6) Which tag displays content on the webpage?
+	a) `<head>`
+	b) `<title>`
+	c) `<body>` ✅
+	d) `<html>`
+
+---
+
+7) Attributes are written in
+	a) Closing tag
+	b) Head tag
+	c) Opening tag ✅
+	d) Body tag
+
+---
+
+8) Correct attribute syntax is
+	a) `<p="center">`
+	b) `<p align=center>`
+	c) `<p align="center">` ✅
+	d) `<p> align="center"`
+
+---
+
+9) Which attribute is used for background color?
+	a) color
+	b) bgcolor ✅
+	c) backcolor
+	d) stylecolor
+
+---
+
+10) Which tag is used for page title?
+	a) `<head>`
+	b) `<body>`
+	c) `<title>` ✅
+	d) `<html>`
+
+---
+
+11) Which tag is root tag of HTML?
+	a) `<head>`
+	b) `<title>`
+	c) `<body>`
+	d) `<html>` ✅
+
+---
+
+12) Background image can be set using
+	a) `<body image="">`
+	b) `<body background="">` ✅
+	c) `<img background="">`
+	d) `<bg image="">`
+
+---
+
+13) Which is NOT an HTML attribute?
+	a) align
+	b) src
+	c) href
+	d) print ✅
+
+---
+
+14) Which tag is used for paragraph?
+	a) `<h1>`
+	b) `<br>`
+	c) `<p>` ✅
+	d) `<hr>`
+
+---
+
+15) HTML is a
+	a) Programming language
+	b) Markup language ✅
+	c) Scripting language
+	d) Database language
+

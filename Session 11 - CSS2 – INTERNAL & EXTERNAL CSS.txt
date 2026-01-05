@@ -1,0 +1,133 @@
+========================================================
+ SESSION 11 : CSS2 – INTERNAL & EXTERNAL CSS
+ 
+========================================================
+
+--------------------------------------------------------
+1) RECAP OF CSS TYPES
+--------------------------------------------------------
+1) Inline CSS   → Inside tag
+2) Internal CSS → Inside <style> tag
+3) External CSS → Separate .css file
+
+(Session 11 covers Internal & External CSS)
+
+========================================================
+2) INTERNAL CSS
+========================================================
+
+--------------------------------------------------------
+WHAT IS INTERNAL CSS?
+--------------------------------------------------------
+CSS written inside <style> tag
+within <head> section.
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Used when:
+- Styling single page
+- Page-specific design
+
+--------------------------------------------------------
+INTERNAL CSS – PRACTICAL EXAMPLE
+--------------------------------------------------------
+<html>
+<head>
+<style>
+  h1 {
+    color: green;
+    text-align: center;
+  }
+  p {
+    font-size: 18px;
+  }
+</style>
+</head>
+<body>
+  <h1>Welcome</h1>
+  <p>Internal CSS Example</p>
+</body>
+</html>
+
+========================================================
+3) ADVANTAGES OF INTERNAL CSS
+========================================================
+- Easy to manage page styles
+- Cleaner than inline CSS
+
+========================================================
+4) EXTERNAL CSS
+========================================================
+
+--------------------------------------------------------
+WHAT IS EXTERNAL CSS?
+--------------------------------------------------------
+CSS written in separate .css file
+and linked to HTML page.
+
+--------------------------------------------------------
+REAL WORLD USE
+--------------------------------------------------------
+Used in:
+- Company websites
+- Large projects
+- Multi-page sites
+
+--------------------------------------------------------
+EXTERNAL CSS FILE (style.css)
+--------------------------------------------------------
+h1 {
+  color: blue;
+  text-align: center;
+}
+
+p {
+  font-size: 16px;
+}
+
+--------------------------------------------------------
+LINKING EXTERNAL CSS
+--------------------------------------------------------
+<link rel="stylesheet"
+      href="style.css">
+
+========================================================
+5) ADVANTAGES OF EXTERNAL CSS
+========================================================
+- Reusable styles
+- Easy maintenance
+- Faster loading
+- Professional approach
+
+========================================================
+6) CSS PRIORITY ORDER
+========================================================
+Inline CSS   → Highest
+Internal CSS → Medium
+External CSS → Lowest
+
+========================================================
+7) REAL WORLD COMBINED EXAMPLE
+========================================================
+
+--------------------------------------------------------
+Example: COMPANY WEBSITE
+--------------------------------------------------------
+• External CSS for whole site
+• Internal CSS for page-specific design
+• Inline CSS for urgent fix
+
+========================================================
+8) INTERVIEW POINTS
+========================================================
+- External CSS preferred
+- link tag connects CSS file
+- style tag used for internal CSS
+
+========================================================
+9) SESSION SUMMARY
+========================================================
+Internal CSS → Page-level styling
+External CSS → Project-level styling
+
